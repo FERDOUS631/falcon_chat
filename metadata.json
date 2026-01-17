@@ -1,0 +1,9 @@
+
+{
+  "name": "Falcon July-36 AI Assistant",
+  "description": "A high-performance personal AI assistant with voice interaction, real-time reasoning, and integrated web tools, inspired by the Falcon July-36 legacy project.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
